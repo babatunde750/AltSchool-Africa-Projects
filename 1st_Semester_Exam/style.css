@@ -1,0 +1,465 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Navigation header*/
+
+.header {
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #543ee8;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+
+.nav-links a {
+    text-decoration: none;
+    color: #222222;
+    font-size: 14px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.login-button, .signup-button {
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.signup-button {
+    background-color: #543ee8;
+    color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+    width: 100%;
+    height: 450px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("images/unsplash_-2vD8lIhdnw.webp");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    width: 70%;
+    margin-left: 8.5%;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    max-width: 700px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 650px;
+}
+
+.get-started-btn {
+    display: inline-block;
+    background-color: #543ee8;
+    color: #ffffff;
+
+    padding: 15px 30px;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Chatter Section */
+
+
+/* About Chatter Section */
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8.5%;
+    gap: 50px;
+    background-color: #ffffff;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #222222;
+}
+
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+
+/* Chatter Section */
+.why-join {
+    padding: 60px 8.5%;
+    background-color: #ffffff;
+}
+
+.why-join h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.why-join-intro {
+    max-width: 1000px;
+    margin: 0 auto 40px;
+
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333333;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.feature-card {
+    flex: 1;
+    max-width: 300px;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    background-color: #ffffff;
+}
+
+/* Feature Icons */
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    background-color: #f4f1ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+}
+
+
+/* Testimonial Section */
+.testimonial {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 8.5%;
+    background-color: #fff6e5;
+}
+
+/* Testimonial Image */
+.testimonial-image {
+    flex: 0 0 160px;
+}
+
+.testimonial-image img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Testimonial Content */
+.testimonial-content {
+    flex: 1;
+}
+
+.testimonial-quote {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.testimonial-content h3 {
+    display: inline-block;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+
+.testimonial-content span {
+    font-size: 14px;
+}
+
+.join-btn {
+    display: inline-block;
+    background-color: #543ee8;
+    color: #ffffff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+
+
+/* Connect Section */
+.connect-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 70px 8.5%;
+    gap: 60px;
+
+    background-color: #ffffff;
+}
+
+/* Left Image Container */
+.connect-images {
+    flex: 1;
+    position: relative;
+
+    height: 300px;
+}
+
+/* Profile Images */
+.profile {
+    position: absolute;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* First Profile */
+.profile-one {
+    width: 100px;
+    height: 100px;
+
+    top: 10px;
+    left: 20px;
+}
+
+/* Second Profile */
+.profile-two {
+    width: 110px;
+    height: 110px;
+
+    top: 100px;
+    left: 130px;
+}
+
+/* Third Profile */
+.profile-three {
+    width: 100px;
+    height: 100px;
+
+    top: 200px;
+    left: 20px;
+}
+
+/* Right Content */
+.connect-content {
+    flex: 1;
+}
+
+/* Heading */
+.connect-content h2 {
+    font-size: 32px;
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+.connect-content p {
+    font-size: 16px;
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+    color: #333333;
+}
+
+/* Button */
+.connect-btn {
+    display: inline-block;
+
+    background-color: #543ee8;
+    color: #ffffff;
+
+    padding: 12px 25px;
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-size: 15px;
+}
+
+
+
+/* Footer Section */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding: 50px 8.5%;
+    background-color: #fff6e5;
+
+    gap: 40px;
+}
+
+/* Footer Logo */
+.footer-logo h2 {
+    color: #543ee8;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Footer Columns */
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Footer Headings */
+.footer-column h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+/* Footer Links */
+.footer-column a {
+    color: #222222;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+/* Hover Effect */
+.footer-column a:hover {
+    color: #543ee8;
+}
+
+
+/* Login and Signup Container */
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Login Button */
+.login-btn {
+    display: inline-block;
+    padding: 12px 30px;
+
+    border: 1px solid #543ee8;
+    border-radius: 5px;
+
+    background-color: #ffffff;
+    color: #222222;
+
+    text-decoration: none;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Signup Button */
+.signup-btn {
+    display: inline-block;
+    padding: 12px 30px;
+
+    background-color: #543ee8;
+    color: #ffffff;
+
+    border: 1px solid #543ee8;
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Hover Effects */
+.login-btn:hover {
+    background-color: #f4f1ff;
+}
+
+.signup-btn:hover {
+    background-color: #4430c7;
+}
+
